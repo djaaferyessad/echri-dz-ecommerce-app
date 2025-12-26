@@ -7,7 +7,6 @@ import '../../../../../navigation_menu.dart';
 import '../../../../../utils/constants/colors.dart';
 import '../../../../../utils/constants/sizes.dart';
 import '../../../../../utils/constants/text_strings.dart';
-import '../../../../../utils/helpers/helper_functions.dart';
 import '../../signup/signup.dart';
 
 class ELoginForm extends StatelessWidget {
@@ -17,7 +16,7 @@ class ELoginForm extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isDark = EHelperFunctions.isDarkMode(context) ;
+   // final isDark = EHelperFunctions.isDarkMode(context) ;
     return Form(
         child: Padding(
           padding: EdgeInsets.symmetric(vertical: ESizes.spaceBtwSections),

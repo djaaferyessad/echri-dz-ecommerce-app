@@ -54,6 +54,10 @@ class ETexts {
       "Account safe" ;
   static const done = "Done";
 
+  static const hometitle = "Good Day for Shopping"  ;
+  static const homesubtitle = 'Yessad Djaafer' ;
+  static const searchBarTitle = "Search in Store";
+
 
 
 

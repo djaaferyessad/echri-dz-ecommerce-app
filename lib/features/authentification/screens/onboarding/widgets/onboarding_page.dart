@@ -5,7 +5,7 @@ import '../../../../../utils/helpers/helper_functions.dart';
 
 class onboardpageview extends StatelessWidget {
   onboardpageview({required this.image , required this.title , required this.subtitle });
-  String image , title , subtitle ;
+  final String image , title , subtitle ;
 
   @override
   Widget build(BuildContext context) {

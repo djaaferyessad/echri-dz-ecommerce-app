@@ -1,5 +1,4 @@
 import 'package:ecommerseapp/features/authentification/controllers/onBoard_controlling.dart';
-import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
 
 import '../../../../../utils/constants/colors.dart';
@@ -8,7 +7,6 @@ import '../../../../../utils/devices/device_utilities.dart';
 import 'package:flutter/material.dart';
 
 import '../../../../../utils/helpers/helper_functions.dart';
-import '../../login/login.dart';
 class OnBoardingNextButton extends StatelessWidget {
   const OnBoardingNextButton({
     super.key,

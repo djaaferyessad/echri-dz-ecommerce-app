@@ -12,7 +12,9 @@ import '../../../../utils/constants/text_strings.dart';
 
 
 class LoginPage extends StatelessWidget {
-      const LoginPage({super.key});
+       const LoginPage({super.key});
+     final  String email = "" ;
+      final String password = "" ;
 
       @override
       Widget build(BuildContext context) {

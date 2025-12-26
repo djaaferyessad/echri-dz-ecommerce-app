@@ -15,6 +15,7 @@ class EelvatedButtontheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)) ,
         textStyle: TextStyle(fontSize: 16 , color: Colors.white , fontWeight: FontWeight.w600),
         padding: EdgeInsets.symmetric(vertical: 18),
+        
 
       ) 
   );

@@ -37,6 +37,6 @@ class NavigationMenu extends StatelessWidget {
 
 class NavigationMenuController extends GetxController {
   final Rx<int> index = 0.obs ;
-final screens =  [ HomeShopView()  , Container(color: Colors.blue) , Container(color: Colors.green) , Container(color: Colors.yellow) ] ;
+final screens =  [ HomeShopView()  , Container(color: Colors.brown)  , Container(color: Colors.green) , Container(color: Colors.yellow) ] ;
 
 }

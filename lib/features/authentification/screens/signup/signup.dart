@@ -1,4 +1,3 @@
-import 'package:ecommerseapp/common/styles/spacing_styles.dart';
 import 'package:ecommerseapp/common/widgets/login_signup/login_divider.dart';
 import 'package:ecommerseapp/common/widgets/login_signup/login_social.dart';
 import 'package:ecommerseapp/features/authentification/screens/signup/verifie_email.dart';
