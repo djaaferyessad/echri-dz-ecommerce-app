@@ -28,6 +28,9 @@ dependencies:
   get_storage: ^2.1.1
   flutter_native_splash: ^2.4.6
   smooth_page_indicator: ^1.2.1
+  provider: ^6.1.5+1
+  flutter_secure_storage: ^10.0.0
+  app_links: ^3.5.0
 
 
 dev_dependencies:

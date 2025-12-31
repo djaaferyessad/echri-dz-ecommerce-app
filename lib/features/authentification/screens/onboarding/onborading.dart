@@ -26,9 +26,9 @@ class OnBoardingView extends StatelessWidget {
             controller: controller.pageController,
             onPageChanged: (index) => controller.updatePageIndicator(index) ,
             children:  [
-              onboardpageview(image: EImages.onborading1 , title: ETexts.onBoardingTitle1 , subtitle:  ETexts.onBoardingSubTitle1),
-              onboardpageview(image: EImages.onborading2 , title: ETexts.onBoardingTitle2 , subtitle:  ETexts.onBoardingSubTitle2),
-              onboardpageview(image: EImages.onborading3 , title: ETexts.onBoardingTitle3 , subtitle:  ETexts.onBoardingSubTitle2),
+              OnboardingPage(image: EImages.onborading1 , title: ETexts.onBoardingTitle1 , subtitle:  ETexts.onBoardingSubTitle1),
+              OnboardingPage(image: EImages.onborading2 , title: ETexts.onBoardingTitle2 , subtitle:  ETexts.onBoardingSubTitle2),
+              OnboardingPage(image: EImages.onborading3 , title: ETexts.onBoardingTitle3 , subtitle:  ETexts.onBoardingSubTitle2),
             ],
           ),
           // skip button

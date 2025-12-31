@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import '../../../../../utils/constants/sizes.dart';
 import '../../../../../utils/helpers/helper_functions.dart';
 
-class onboardpageview extends StatelessWidget {
-  onboardpageview({required this.image , required this.title , required this.subtitle });
+class OnboardingPage extends StatelessWidget {
+  const OnboardingPage({super.key,required this.image , required this.title , required this.subtitle });
   final String image , title , subtitle ;
 
   @override
